@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="thedls.client/thedls.client.esproj">
+    <BuildDependency Project="TheDls.Server/TheDls.Server.csproj" />
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TheDls.Server/TheDls.Server.csproj" />
+</Solution>

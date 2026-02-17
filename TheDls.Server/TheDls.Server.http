@@ -1,0 +1,5 @@
+﻿@TheDls.Server_HostAddress = https://localhost:5001
+
+GET {{TheDls.Server_HostAddress}}/api/wordlescores
+
+###

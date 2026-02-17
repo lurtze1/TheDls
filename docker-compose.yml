@@ -1,0 +1,36 @@
+services:
+  thedls.client:
+    build:
+      context: ./thedls.client
+      dockerfile: Dockerfile
+    networks:
+      - thedls-network
+  thedls.server:
+    build:
+      context: .
+      dockerfile: TheDls.Server/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=https://+:5000
+      - POSTGRES_HOST=thedls.db
+      - POSTGRES_PORT=5432
+      - POSTGRES_DB=/run/secrets/db_name
+      - POSTGRES_USER=/run/secrets/db_user
+      - POSTGRES_PASSWORD=/run/secrets/db_password
+      - GOOGLE_CLIENT_ID=/run/secrets/google_client_id
+      - GOOGLE_CLIENT_SECRET=/run/secrets/google_client_secret
+    networks:
+      - thedls-network
+  thedls.db:
+    image: postgres:18.1-trixie
+    container_name: thedls.database
+    restart: always
+    environment:
+      - POSTGRES_DB=/run/secrets/db_name
+      - POSTGRES_USER=/run/secrets/db_user
+      - POSTGRES_PASSWORD=/run/secrets/db_password 
+    networks:
+      - thedls-network
+networks:
+  thedls-network:
+    driver: bridge

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"D:\\\\Projects\\\\TheDls\" status)",
+      "Bash(git -C \"D:\\\\Projects\\\\TheDls\" add CLAUDE.md)",
+      "Bash(git -C \"D:\\\\Projects\\\\TheDls\" commit -m \"$\\(cat <<''EOF''\nAdd CLAUDE.md with project guidance for Claude Code\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(npm run type-check:*)",
+      "Bash(npm run lint)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet ef migrations:*)",
+      "Bash(npm run build:*)",
+      "Bash(dotnet run)",
+      "Bash(npm run dev:*)",
+      "Bash(podman compose:*)",
+      "Bash(podman logs:*)",
+      "Bash(podman ps:*)",
+      "Bash(curl:*)"
+    ]
+  },
+  "outputStyle": "default"
+}

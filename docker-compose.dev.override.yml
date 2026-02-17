@@ -1,0 +1,15 @@
+services:
+  thedls.server:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=https://+:5001
+    ports:
+      - "5000:5000"
+      - "5001:5001"
+  thedls.db:
+    ports:
+       - "5432:5432"
+    volumes:
+      - thedlsDb:/var/lib/postgresql/data"
+volumes:
+    thedlsDb:  

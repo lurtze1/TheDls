@@ -1,0 +1,38 @@
+# Dependencies (reinstalled in container)
+node_modules/
+
+# Build outputs (rebuilt in container)
+dist/
+
+# Development/cache
+.vite/
+.cache/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Environment (secrets handled separately)
+*.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Docker files
+Dockerfile*
+.dockerignore
+
+# Documentation
+*.md
+CHANGELOG*
+
+# OS
+.DS_Store
+Thumbs.db

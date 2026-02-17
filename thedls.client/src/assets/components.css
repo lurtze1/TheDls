@@ -1,0 +1,108 @@
+/* Score card component - shared between WordleScore and ScrandleScore */
+.score-card {
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius);
+  background-color: var(--color-background-mute);
+}
+
+.score-card .loading {
+  text-align: center;
+  padding: 2rem;
+}
+
+.score-card .content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Input/display section shared styles */
+.input-section,
+.display-section {
+  width: 100%;
+}
+
+.input-section .inputs,
+.display-section .display {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  width: 100%;
+  padding: var(--spacing-md);
+}
+
+.input-section .inputs > *,
+.display-section .display > * {
+  align-self: flex-start;
+}
+
+/* Parsed section with border separator */
+.parsed-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border);
+}
+
+/* Grid display for emoji grids */
+.grid-display {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.grid-display .grid-row {
+  display: flex;
+  gap: var(--spacing-xs);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.grid-display .grid-box {
+  font-size: var(--font-size-grid);
+}
+
+/* Field wrappers - display and text fields */
+.display-field,
+.text-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.display-field .value {
+  padding: var(--padding-input);
+  font-size: var(--font-size-lg);
+}
+
+.text-field .text-display {
+  padding: var(--padding-input);
+}
+
+/* Checkbox field layout */
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.checkbox-field .checkbox-display {
+  font-weight: var(--font-weight-label);
+}
+
+.checkbox-field input[type="checkbox"] {
+  width: auto;
+  height: auto;
+  margin: 0;
+  cursor: pointer;
+}
+
+.checkbox-field label {
+  cursor: pointer;
+}

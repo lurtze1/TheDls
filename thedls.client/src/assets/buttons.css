@@ -1,0 +1,21 @@
+/* Primary submit button */
+.submit-btn {
+  padding: var(--button-padding);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  margin-top: var(--spacing-lg);
+}
+
+.submit-btn:hover {
+  opacity: 0.8;
+}
+
+/* Input section buttons (parse, etc.) */
+.input-section .inputs button {
+  margin-top: 1em;
+  width: 100%;
+  height: 2rem;
+}
